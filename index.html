@@ -8,15 +8,15 @@
     <script src="https://kit.fontawesome.com/95a0bc5b81.js" crossorigin="anonymous"></script>
     <title>Portfólio de Jefferson Alves</title>
 </head>
-<body>
+<body class="escuro">
     <header>
         <nav id="menu">
             <ul>
-                <li><a href="#"><i class="fa-solid fa-house"></i></a></li>
-                <li><a href="#"><i class="fa-solid fa-brain"></i></a></li>
-                <li><a href="#"><i class="fa-solid fa-user-graduate"></i></a></li>
-                <li><a href="#"><i class="fa-solid fa-hammer"></i></a></li>
-                <li><a href="#"><i class="fa-solid fa-moon"></i></a></li>
+                <li><a href=".ficha" class="link"><i class="fa-solid fa-house"></i></a></li>
+                <li><a href=".skills" class="link"><i class="fa-solid fa-brain"></i></a></li>
+                <li><a href=".formacao" class="link"><i class="fa-solid fa-user-graduate"></i></a></li>
+                <li><a href=".projetos" class="link"><i class="fa-solid fa-hammer"></i></a></li>
+                <li><a href="#" class="link" id="botao-tema"><i class="fa-solid fa-moon"></i></a></li>
             </ul>
         </nav>
     </header>
@@ -24,7 +24,7 @@
     <main>
        <section class="ficha">
            <img src="imagens/jefferson-alves.jpg" alt="Foto de Jefferson Alves">
-           <h1>Jefferson Alves</h1>
+           <h1 class="h1-inicial">Jefferson Alves</h1>
            <p>Sou formado em Engenharia de Software pela USP com pós-graduação em inteligência artificial no MIT e MBA em business management na Universidade de Genebra. Atualmente trabalho na Apple como gerente de negócios com foco no desenvolvimento de IAs e internet das coisas. Eu também atuo como mentor de negócios na JP Morgan. Sempre fui apaixonado por tecnologia e negócios, e eu sempre espero contribuir positivamente para o mundo dos negócios por meio da tecnologia.</p>
            <div class="social">
             <a href="https://www.linkedin.com/in/guanabara" target="_blank" rel="nofollow"><i class="fa-brands fa-linkedin"></i></a>
@@ -302,11 +302,76 @@
 
             <div class="projeto-container">
                 <div class="projeto">
-                    <img src="imagens/projeto-01-videos.jpg" alt="Projeto 1">
+                    <img src="imagens/projeto-01-videos.jpg" alt="Projeto Imagens" class="foto">
                     <div class="projeto-info">
                         <p class="periodo">2022</p>
                         <h3 class="titulo">Projeto de Vídeos</h3>
                         <p>Projeto construido para treinar a inserção de vídeos em nosso site</p>
+                        <details class="descricao">
+                            <summary>Saiba Mais</summary>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Et ab nihil reprehenderit in odit cumque possimus quasi, at unde rem magni amet cum facere iusto fugiat officia nostrum facilis inventore hic quam illum ex vero? Fugit incidunt expedita itaque facere dolor ab mollitia, provident excepturi sequi inventore magni, ducimus saepe harum et vero. Accusamus, perferendis reiciendis excepturi similique quidem, nihil ipsum animi nulla facilis in blanditiis nobis minus a inventore dolore commodi tenetur ullam veritatis dicta cumque deserunt. Porro maxime deserunt officiis voluptate, rerum amet cum expedita voluptatibus alias distinctio iure dolorum eaque incidunt, ipsum aliquam nulla? Quam, dolor magnam!</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="projeto">
+                    <img src="imagens/projeto-02-cordel.jpg" alt="Projeto Cordel" class="foto">
+                    <div class="projeto-info">
+                        <p class="periodo">2022</p>
+                        <h3 class="titulo">Projeto Cordel</h3>
+                        <p>Projeto construido para treinar Paralax em imagens</p>
+                        <details class="descricao">
+                            <summary>Saiba Mais</summary>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Et ab nihil reprehenderit in odit cumque possimus quasi, at unde rem magni amet cum facere iusto fugiat officia nostrum facilis inventore hic quam illum ex vero? Fugit incidunt expedita itaque facere dolor ab mollitia, provident excepturi sequi inventore magni, ducimus saepe harum et vero. Accusamus, perferendis reiciendis excepturi similique quidem, nihil ipsum animi nulla facilis in blanditiis nobis minus a inventore dolore commodi tenetur ullam veritatis dicta cumque deserunt. Porro maxime deserunt officiis voluptate, rerum amet cum expedita voluptatibus alias distinctio iure dolorum eaque incidunt, ipsum aliquam nulla? Quam, dolor magnam!</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="projeto">
+                    <img src="imagens/projeto-03-android.jpg" alt="Projeto Android" class="foto">
+                    <div class="projeto-info">
+                        <p class="periodo">2023</p>
+                        <h3 class="titulo">Projeto Android</h3>
+                        <p>Projeto construido para treinar conteúdos dinâmicos.</p>
+                        <details class="descricao">
+                            <summary>Saiba Mais</summary>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Et ab nihil reprehenderit in odit cumque possimus quasi, at unde rem magni amet cum facere iusto fugiat officia nostrum facilis inventore hic quam illum ex vero? Fugit incidunt expedita itaque facere dolor ab mollitia, provident excepturi sequi inventore magni, ducimus saepe harum et vero. Accusamus, perferendis reiciendis excepturi similique quidem, nihil ipsum animi nulla facilis in blanditiis nobis minus a inventore dolore commodi tenetur ullam veritatis dicta cumque deserunt. Porro maxime deserunt officiis voluptate, rerum amet cum expedita voluptatibus alias distinctio iure dolorum eaque incidunt, ipsum aliquam nulla? Quam, dolor magnam!</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="projeto">
+                    <img src="imagens/projeto-04-links.jpg" alt="Projeto Links" class="foto">
+                    <div class="projeto-info">
+                        <p class="periodo">2024</p>
+                        <h3 class="titulo">Projeto de Links</h3>
+                        <p>Projeto construido para treinar a inserção de links e iframe de maneira dinâmica</p>
+                        <details class="descricao">
+                            <summary>Saiba Mais</summary>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Et ab nihil reprehenderit in odit cumque possimus quasi, at unde rem magni amet cum facere iusto fugiat officia nostrum facilis inventore hic quam illum ex vero? Fugit incidunt expedita itaque facere dolor ab mollitia, provident excepturi sequi inventore magni, ducimus saepe harum et vero. Accusamus, perferendis reiciendis excepturi similique quidem, nihil ipsum animi nulla facilis in blanditiis nobis minus a inventore dolore commodi tenetur ullam veritatis dicta cumque deserunt. Porro maxime deserunt officiis voluptate, rerum amet cum expedita voluptatibus alias distinctio iure dolorum eaque incidunt, ipsum aliquam nulla? Quam, dolor magnam!</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="projeto">
+                    <img src="imagens/projeto-05-login.jpg" alt="Projeto Login" class="foto">
+                    <div class="projeto-info">
+                        <p class="periodo">2024</p>
+                        <h3 class="titulo">Projeto Login</h3>
+                        <p>Projeto construido para treinar a login de tela</p>
+                        <details class="descricao">
+                            <summary>Saiba Mais</summary>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Et ab nihil reprehenderit in odit cumque possimus quasi, at unde rem magni amet cum facere iusto fugiat officia nostrum facilis inventore hic quam illum ex vero? Fugit incidunt expedita itaque facere dolor ab mollitia, provident excepturi sequi inventore magni, ducimus saepe harum et vero. Accusamus, perferendis reiciendis excepturi similique quidem, nihil ipsum animi nulla facilis in blanditiis nobis minus a inventore dolore commodi tenetur ullam veritatis dicta cumque deserunt. Porro maxime deserunt officiis voluptate, rerum amet cum expedita voluptatibus alias distinctio iure dolorum eaque incidunt, ipsum aliquam nulla? Quam, dolor magnam!</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="projeto">
+                    <img src="imagens/projeto-06-album.jpg" alt="Projeto album" class="foto">
+                    <div class="projeto-info">
+                        <p class="periodo">2025</p>
+                        <h3 class="titulo">Projeto de Vídeos</h3>
+                        <p>Projeto construido para treinar a inserção de imagens dinâmicas</p>
                         <details class="descricao">
                             <summary>Saiba Mais</summary>
                             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Et ab nihil reprehenderit in odit cumque possimus quasi, at unde rem magni amet cum facere iusto fugiat officia nostrum facilis inventore hic quam illum ex vero? Fugit incidunt expedita itaque facere dolor ab mollitia, provident excepturi sequi inventore magni, ducimus saepe harum et vero. Accusamus, perferendis reiciendis excepturi similique quidem, nihil ipsum animi nulla facilis in blanditiis nobis minus a inventore dolore commodi tenetur ullam veritatis dicta cumque deserunt. Porro maxime deserunt officiis voluptate, rerum amet cum expedita voluptatibus alias distinctio iure dolorum eaque incidunt, ipsum aliquam nulla? Quam, dolor magnam!</p>
@@ -321,7 +386,7 @@
     </main>
 
     <footer>
-
+        Portfólio desenvolvido por <a href="https://github.com/asaelchristian" target="_blank">Asael Christian</a> em 2026
     </footer>
 
 
